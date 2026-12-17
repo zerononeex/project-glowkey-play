@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Matte Charcoal Console Faceplate -->
+    <linearGradient id="chassisBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a3038" />
+      <stop offset="55%" stop-color="#1d2228" />
+      <stop offset="100%" stop-color="#14181d" />
+    </linearGradient>
+    <linearGradient id="oliveRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#84a850" />
+      <stop offset="50%" stop-color="#5b7437" />
+      <stop offset="100%" stop-color="#435627" />
+    </linearGradient>
+
+    <!-- 4 Glowing Keycap Gradients (Option 01: Red, Yellow, Lime, Cyan) -->
+    <linearGradient id="keyRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff7a7a" />
+      <stop offset="55%" stop-color="#f04242" />
+      <stop offset="100%" stop-color="#c92424" />
+    </linearGradient>
+    <linearGradient id="keyYellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffed75" />
+      <stop offset="55%" stop-color="#f7be1e" />
+      <stop offset="100%" stop-color="#d68b00" />
+    </linearGradient>
+    <linearGradient id="keyLime" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bdf554" />
+      <stop offset="55%" stop-color="#69d438" />
+      <stop offset="100%" stop-color="#35a620" />
+    </linearGradient>
+    <linearGradient id="keyCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#74ecff" />
+      <stop offset="55%" stop-color="#25b8f2" />
+      <stop offset="100%" stop-color="#0f7cd4" />
+    </linearGradient>
+
+    <!-- Inner Backlight Specular -->
+    <radialGradient id="keyInnerGlow" cx="50%" cy="35%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.46" />
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- LED Bar Gradients -->
+    <linearGradient id="ledGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9effb2" />
+      <stop offset="100%" stop-color="#1ed956" />
+    </linearGradient>
+    <linearGradient id="ledBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94ebff" />
+      <stop offset="100%" stop-color="#1a94e8" />
+    </linearGradient>
+
+    <!-- Soft Backlight Glows -->
+    <filter id="glowRed" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#ff4545" flood-opacity="0.55" />
+    </filter>
+    <filter id="glowYellow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#ffd02b" flood-opacity="0.52" />
+    </filter>
+    <filter id="glowLime" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#6ce635" flood-opacity="0.52" />
+    </filter>
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#22c0ff" flood-opacity="0.56" />
+    </filter>
+    <filter id="glowLedG" x="-40%" y="-80%" width="180%" height="260%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5.5" flood-color="#22e55b" flood-opacity="0.9" />
+    </filter>
+    <filter id="glowLedB" x="-40%" y="-80%" width="180%" height="260%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5.5" flood-color="#1d9bf0" flood-opacity="0.9" />
+    </filter>
+  </defs>
+
+  <!-- Outer Rounded Hardware Chassis -->
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#chassisBg)" stroke="#38404a" stroke-width="4" />
+  <!-- Signature Olive Inner Trim Bezel -->
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="url(#oliveRim)" stroke-width="14" />
+  <!-- Recessed Faceplate Inner Shadow Line -->
+  <rect x="44" y="44" width="424" height="424" rx="76" fill="#1b2026" stroke="#111519" stroke-width="4" />
+
+  <!-- ================= TOP-LEFT: RED KEY + SOLID GREEN LED ================= -->
+  <rect x="74" y="72" width="166" height="166" rx="34" fill="#0f1317" />
+  <rect x="82" y="86" width="150" height="146" rx="28" fill="#801717" />
+  <rect x="82" y="78" width="150" height="142" rx="28" fill="url(#keyRed)" filter="url(#glowRed)" />
+  <rect x="86" y="82" width="142" height="134" rx="24" fill="url(#keyInnerGlow)" />
+  <rect x="84" y="80" width="146" height="138" rx="26" fill="none" stroke="#ffffff" stroke-opacity="0.34" stroke-width="3" />
+  <!-- Solid Green LED Slit -->
+  <rect x="108" y="246" width="98" height="18" rx="9" fill="#0c0f12" stroke="#2c343d" stroke-width="2" />
+  <rect x="114" y="250" width="86" height="10" rx="5" fill="url(#ledGreen)" filter="url(#glowLedG)" />
+
+  <!-- ================= TOP-RIGHT: YELLOW KEY + DOUBLE-DASH BLUE LED ================= -->
+  <rect x="272" y="72" width="166" height="166" rx="34" fill="#0f1317" />
+  <rect x="280" y="86" width="150" height="146" rx="28" fill="#8f5c00" />
+  <rect x="280" y="78" width="150" height="142" rx="28" fill="url(#keyYellow)" filter="url(#glowYellow)" />
+  <rect x="284" y="82" width="142" height="134" rx="24" fill="url(#keyInnerGlow)" />
+  <rect x="282" y="80" width="146" height="138" rx="26" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="3" />
+  <!-- Double-Dash Blue LED Slit -->
+  <rect x="306" y="246" width="98" height="18" rx="9" fill="#0c0f12" stroke="#2c343d" stroke-width="2" />
+  <rect x="312" y="250" width="38" height="10" rx="5" fill="url(#ledBlue)" filter="url(#glowLedB)" />
+  <rect x="360" y="250" width="38" height="10" rx="5" fill="url(#ledBlue)" filter="url(#glowLedB)" />
+
+  <!-- ================= BOTTOM-LEFT: LIME KEY + SOLID GREEN LED ================= -->
+  <rect x="74" y="276" width="166" height="166" rx="34" fill="#0f1317" />
+  <rect x="82" y="290" width="150" height="146" rx="28" fill="#236610" />
+  <rect x="82" y="282" width="150" height="142" rx="28" fill="url(#keyLime)" filter="url(#glowLime)" />
+  <rect x="86" y="286" width="142" height="134" rx="24" fill="url(#keyInnerGlow)" />
+  <rect x="84" y="284" width="146" height="138" rx="26" fill="none" stroke="#ffffff" stroke-opacity="0.38" stroke-width="3" />
+  <!-- Solid Green LED Slit -->
+  <rect x="108" y="450" width="98" height="18" rx="9" fill="#0c0f12" stroke="#2c343d" stroke-width="2" />
+  <rect x="114" y="454" width="86" height="10" rx="5" fill="url(#ledGreen)" filter="url(#glowLedG)" />
+
+  <!-- ================= BOTTOM-RIGHT: CYAN KEY + DOUBLE-DASH BLUE LED ================= -->
+  <rect x="272" y="276" width="166" height="166" rx="34" fill="#0f1317" />
+  <rect x="280" y="290" width="150" height="146" rx="28" fill="#0a4c82" />
+  <rect x="280" y="282" width="150" height="142" rx="28" fill="url(#keyCyan)" filter="url(#glowCyan)" />
+  <rect x="284" y="286" width="142" height="134" rx="24" fill="url(#keyInnerGlow)" />
+  <rect x="282" y="284" width="146" height="138" rx="26" fill="none" stroke="#ffffff" stroke-opacity="0.38" stroke-width="3" />
+  <!-- Double-Dash Blue LED Slit -->
+  <rect x="306" y="450" width="98" height="18" rx="9" fill="#0c0f12" stroke="#2c343d" stroke-width="2" />
+  <rect x="312" y="454" width="38" height="10" rx="5" fill="url(#ledBlue)" filter="url(#glowLedB)" />
+  <rect x="360" y="454" width="38" height="10" rx="5" fill="url(#ledBlue)" filter="url(#glowLedB)" />
+</svg>
